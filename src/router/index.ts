@@ -14,7 +14,7 @@ const routes = [
       {
         path: 'user',
         name: 'User',
-        component: () => import('@/components/user.vue'),
+        component: () => import('@/views/sys/user/index.vue'),
       }
   
     ]
